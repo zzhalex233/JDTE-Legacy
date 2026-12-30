@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": {
+      "item": "minecraft:slime_ball"
+    },
+    "F": {
+      "item": "justdirethings:ferricore_ingot"
+    },
+    "G": {
+      "item": "justdirethings:gooblock_tier1"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SFS",
+    " G "
+  ],
+  "result": {
+    "item": "jdte:rockmarrow_goo"
+  }
+}
